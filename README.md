@@ -150,7 +150,7 @@ CreatorFlow/
 
 ## 十一、开源协议
 
-MIT License
+PolyForm Noncommercial License 1.0.0（仅限非商业使用；任何商业用途需另行取得作者书面授权）
 
 ---
 
